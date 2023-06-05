@@ -18,3 +18,6 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 ### **Vision Statement:**
  Empowering convenience store owners and managers with seamless inventory management, real-time insights, and streamlined operations to drive success and growth in the retail industry.
 
+**Goal for iteration - 1:**
+
+
