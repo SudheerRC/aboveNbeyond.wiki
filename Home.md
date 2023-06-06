@@ -22,4 +22,7 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 https://app.hourone.ai/player/677f5281f95f478490010fe1a2bdfac7
 
 **Goal for iteration - 1:**
-The app will implement all user stories mentioned with priority 1 and 2 with local database and it's script generated through visual studio.
+The app will implement all user stories mentioned with priorities 1 and 2 with local database and it's script generated through visual studio.
+
+**Link for User Stories:**
+https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUB1NWnnon2f0hJICeirQ6-lg?e=wQCYCL
