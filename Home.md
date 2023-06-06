@@ -19,8 +19,8 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
  Empowering convenience store owners and managers with seamless inventory management, real-time insights, and streamlined operations to drive success and growth in the retail industry.
 
 ### **Link for the Elevator Pitch:**
-Video Link: https://app.hourone.ai/player/677f5281f95f478490010fe1a2bdfac7
-Draft Link: https://docs.google.com/document/d/1RCHl09MLIdkL35dlQmExtO1QyICOhyrkDMwUOzvAF_w/edit?usp=sharing
+* Video Link: https://app.hourone.ai/player/677f5281f95f478490010fe1a2bdfac7 
+* Draft Link: https://docs.google.com/document/d/1RCHl09MLIdkL35dlQmExtO1QyICOhyrkDMwUOzvAF_w/edit?usp=sharing
 
 **Goal for iteration - 1:**
 The app will implement all user stories mentioned with priorities 1 and 2 with local database and it's script generated through visual studio.
