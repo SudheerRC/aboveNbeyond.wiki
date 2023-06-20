@@ -4,7 +4,8 @@ Welcome to the aboveNbeyond wiki!
 
 This desktop and mobile application helps the convenience store owners and managers to keep track of their inventory and sales reports and make their business hassle free off.
 
-**Programming Languages used:** C# and Sql
+**Programming Languages used:** WinForm C# application
+**IDE used:** Microsoft Visual Studio
 
 **Expected Challenges:**
 * To figure out how the barcode scanner works in C# and how to integrate it with the app.
