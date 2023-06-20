@@ -22,6 +22,7 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 * Video Link: https://app.hourone.ai/player/677f5281f95f478490010fe1a2bdfac7 
 * Draft Link: https://docs.google.com/document/d/1RCHl09MLIdkL35dlQmExtO1QyICOhyrkDMwUOzvAF_w/edit?usp=sharing
 
+### **Iteration Goals:**
 **Goal for iteration - 1:**
 The app will implement all user stories mentioned with priorities 1 and 2 with local database and it's script generated through visual studio.
 
@@ -34,6 +35,9 @@ The app will implement all user stories mentioned with priorities 1 and 2 with l
 * Add managers to a store
 * To display the products of that store/store's inventory
 * Search for product in a store
+
+**Testing for iteration - 1:**
+Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually.
 
 **Goal for iteration - 2:**
  We will work on implementing creating and tracking sales for the stores. Also on creating orders.
