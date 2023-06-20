@@ -35,7 +35,7 @@ The app will implement all user stories mentioned with priorities 1 and 2 with l
 * Add vendors to a store
 * Add managers to a store
 * To display the products of that store/store's inventory
-* Search for product in a store
+
 
 **Testing for iteration - 1:**
 Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually.
