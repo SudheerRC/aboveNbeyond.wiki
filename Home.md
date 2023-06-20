@@ -25,5 +25,18 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 **Goal for iteration - 1:**
 The app will implement all user stories mentioned with priorities 1 and 2 with local database and it's script generated through visual studio.
 
+**Completed items after iteration - 1:**
+* Login and registration into the application
+* Add/create a store for the user
+* Displays all the stores for that user
+* Add product to a store
+* Add vendors to a store
+* Add managers to a store
+* To display the products of that store/store's inventory
+* Search for product in a store
+
+**Goal for iteration - 2:**
+ We will work on implementing creating and tracking sales for the stores. Also on creating orders.
+
 **Link for User Stories:**
 https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUB1NWnnon2f0hJICeirQ6-lg?e=wQCYCL
