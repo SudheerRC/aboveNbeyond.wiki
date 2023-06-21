@@ -41,9 +41,9 @@ The app will implement all user stories mentioned with priorities 1 and 2 with l
 Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually.
 
 **Goal for iteration - 2:**
- We will work on implementing creating and tracking sales for the stores.
- Will work on implementing orders using information of the stores inventory availability.
- Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
+*  We will work on implementing creating and tracking sales for the stores.
+*  Will work on implementing orders using information of the stores inventory availability.
+*  Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
 
 **Link for User Stories:**
 https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUB1NWnnon2f0hJICeirQ6-lg?e=wQCYCL
