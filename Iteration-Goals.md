@@ -14,6 +14,6 @@ To display the products of that store/store's inventory
 
 **Goal for iteration - 2:**
 
-We will work on implementing creating and tracking sales for the stores.
+We will work on implementing drop down menus for the navigation bars for consistency.
 Will work on implementing orders using information of the stores inventory availability.
 Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
