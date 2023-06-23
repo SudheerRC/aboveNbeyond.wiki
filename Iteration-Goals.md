@@ -12,6 +12,9 @@ To display the products of that store/store's inventory
 
 **Testing for iteration - 1:** Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually.
 
+**Exe File Link for iteration -1:**
+https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive_link
+
 **Goal for iteration - 2:**
 
 We will work on implementing drop down menus for the navigation bars for consistency.
