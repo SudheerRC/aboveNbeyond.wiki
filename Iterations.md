@@ -22,3 +22,4 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 We will work on implementing drop down menus for the navigation bars for consistency.
 Will work on implementing orders using information of the stores inventory availability.
 Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
+We will work on user stories with priority 3 and 4. The link for the user stories is in home page
