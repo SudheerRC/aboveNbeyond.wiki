@@ -3,13 +3,13 @@
 
 **Completed items after iteration - 1:**
 
-Login and registration into the application
-Add/create a store for the user
-Displays all the stores for that user
-Add product to a store
-Add vendors to a store
-Add managers to a store
-To display the products of that store/store's inventory
+* Login and registration into the application
+* Add/create a store for the user
+* Displays all the stores for that user
+* Add product to a store
+* Add vendors to a store
+* Add managers to a store
+* To display the products of that store/store's inventory
 
 **Testing for iteration - 1:** Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually.
 
