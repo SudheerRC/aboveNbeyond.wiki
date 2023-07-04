@@ -35,7 +35,7 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 **Exe File Link for iteration -2:**
 https://drive.google.com/file/d/1_QAl6hRAK5kX4Yvcto7oo9kg2wtysieS/view?usp=sharing
 
-**Bug unable to fix in this iteration: **
+### Bug unable to fix in this iteration:
 The list views seem to be rendering in all the windows platforms as desired but there seems to be a resolution mismatch for mac devices that run the exe file through vlab.
 
 ## Iteration - 3:
