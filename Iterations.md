@@ -32,6 +32,9 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 * Owner/Manager can place an order for products in a store based on store's inventory.
 * Owner/Manager can receive an order for orders placed and modify the inventory.
 
+**Exe File Link for iteration -2:**
+https://drive.google.com/drive/folders/1KqMmYib5_bHhaS6vK9JkRIY4pPoncOOD?usp=sharing
+
 ## Iteration - 3:
 **Goal for iteration - 3:**
 * Implement to delete stores for a user.
