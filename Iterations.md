@@ -19,7 +19,22 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 ## Iteration - 2:
 **Goal for iteration - 2:**
 
-We will work on implementing drop down menus for the navigation bars for consistency.
-Will work on implementing orders using information of the stores inventory availability.
-Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
-We will work on user stories with priority 3 and 4. The link for the user stories is in home page
+* We will work on implementing drop down menus for the navigation bars for consistency.
+* Will work on implementing orders using information of the stores inventory availability.
+* Will be working on implementing highlights panel with multiple sub blocks to display common information of the application.
+* We will work on user stories with priority 3 and 4. The link for the user stories is in home page
+
+**Completed items after iteration - 2:**
+* Search inventory based on product criteria and view the product details.
+* View user information after logging in
+* Search on main dashboard(Global Search) based on product's name, store's name, vendor's name
+* One can click on the global search result and view/edit the respective product or vendor. Clicking on a store will take you to the store's home page.
+* Owner/Manager can place an order for products in a store based on store's inventory.
+* Owner/Manager can receive an order for orders placed and modify the inventory.
+
+## Iteration - 3:
+**Goal for iteration - 3:**
+* Implement to delete stores for a user
+* Implement to remove a product from store
+* Implement to remove a vendor from store
+
