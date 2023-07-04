@@ -33,7 +33,7 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 * Owner/Manager can receive an order for orders placed and modify the inventory.
 
 **Exe File Link for iteration -2:**
-https://drive.google.com/file/d/1_QAl6hRAK5kX4Yvcto7oo9kg2wtysieS/view?usp=sharing
+https://drive.google.com/drive/folders/1KqMmYib5_bHhaS6vK9JkRIY4pPoncOOD?usp=sharing
 
 ## Iteration - 3:
 **Goal for iteration - 3:**
