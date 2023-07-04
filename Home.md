@@ -24,4 +24,4 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 * Draft Link: https://docs.google.com/document/d/1RCHl09MLIdkL35dlQmExtO1QyICOhyrkDMwUOzvAF_w/edit?usp=sharing
 
 ### **Link for User Stories:**
-https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUB1NWnnon2f0hJICeirQ6-lg?e=wQCYCL
+https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUBRE0BiqSD5WgKeAGqyHAK6A?e=FHFNb0
