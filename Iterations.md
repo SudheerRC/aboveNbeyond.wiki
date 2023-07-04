@@ -34,7 +34,8 @@ https://drive.google.com/file/d/1oZspk19_I-t03IjwtenLoUoaEp83mbt0/view?usp=drive
 
 ## Iteration - 3:
 **Goal for iteration - 3:**
-* Implement to delete stores for a user
-* Implement to remove a product from store
-* Implement to remove a vendor from store
+* Implement to delete stores for a user.
+* Implement to remove a product from store.
+* Implement to remove a vendor from store.
+* Implement Sales feature for a store and update inventory based on sale.
 
