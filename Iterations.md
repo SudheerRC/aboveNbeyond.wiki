@@ -44,8 +44,3 @@ The list views seem to be rendering in all the windows platforms as desired but 
 * Implement to remove a product from store.
 * Implement to remove a vendor from store.
 * Implement Sales feature for a store and update inventory based on sale.
-
-### User Logins:
-* Username: test123@gmail.com Password: test@123
-* Username: user123@gmail.com Password: user@123
-* Username: mystores@gmail.com Password: mystores@123
