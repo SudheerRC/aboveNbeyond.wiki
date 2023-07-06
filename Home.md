@@ -25,3 +25,8 @@ Vijay Kondapaneni (vk00019@my.westga.edu)
 
 ### **Link for User Stories:**
 https://westgasits-my.sharepoint.com/:x:/g/personal/vk00019_my_westga_edu/EYcMbF-DZu5Fj6-iQGmQibUBRE0BiqSD5WgKeAGqyHAK6A?e=FHFNb0
+
+### User Logins:
+* Username: test123@gmail.com Password: test@123
+* Username: user123@gmail.com Password: user@123
+* Username: mystores@gmail.com Password: mystores@123
