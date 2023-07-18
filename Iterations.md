@@ -68,7 +68,7 @@ Once a vendor is added to the store, user can now specify which products this ve
 
 At this point the user can now place an order to any vendor from the list of the vendors that they have added to their store. This is so they can continue their business going forward and keep adding stock to their inventory by placing more and more orders.
 
-* Sales feature
+* Sales feature - 
 Ideally this app will sync with the sales data from the local register of a store time to time. This will happen in the future.
 
 To simulate this, we have added few sales data to one store - "Skyline View Shopette" of user with user email - "test123@gmail.com". Please refer to this to have an idea of how this feature would integrate with the app.
