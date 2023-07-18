@@ -73,7 +73,7 @@ Ideally this app will sync with the sales data from the local register of a stor
 
 To simulate this, we have added few sales data to one store - "Skyline View Shopette" of user with user email - "test123@gmail.com". Please refer to this to have an idea of how this feature would integrate with the app.
 
-**Testing for iteration - 3:**
+**Test report for iteration - 3:**
 Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously. All the forms were tested for their ability to interact, and expected functionality of the buttons present in them. Rendering of data to and from the database to forms and list views/ data grid views has also been tested manually. The flow of the application has also been tested manually and its working as expected.
 
 All the model classes of the project has been tested using Nunit testing for creating objects, setting and getting the values of variables appropriately.
