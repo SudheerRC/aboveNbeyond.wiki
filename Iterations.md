@@ -45,5 +45,17 @@ The list views seem to be rendering in all the windows platforms as desired but 
 **Goal for iteration - 3:**
 * Implement to delete stores for a user.
 * Implement to remove a product from store.
-* Implement to remove a vendor from store.
+* Implement editing details of a product from store.
 * Implement Sales feature for a store and update inventory based on sale.
+
+**Completed items after iteration - 3:**
+* Owner/Manager can delete the store's inventory item after searching for that product.
+* Owner can delete their store when they no longer need it.
+* Owner/Manager can view all the sales that occurred recently.
+* Owner/Manager can view the detailed information of a sale by selecting a sale from the list of sales.
+* Owner/Manager can view the sales and their details based on a date range.
+* Owner/Manager can give the value for minimum quantity of any product that must be present in a store while adding product to store.
+* Based on the default product's quantity value present and the product's quantity available at that time, one can place order for more products by just clicking some buttons.
+
+**Testing for iteration - 3:**
+Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually. All the forms were tested for their ability to interact, and expected functionality of the buttons present in them. Rendering of data to and from the database to forms and list views/ data grid views has also been tested manually. The flow of the application has also been tested manually and its working as expected.
