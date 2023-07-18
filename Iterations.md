@@ -49,27 +49,27 @@ The list views seem to be rendering in all the windows platforms as desired but 
 * Implement Sales feature for a store and update inventory based on sale.
 
 **Completed items after iteration - 3:**
-* Owner/Manager can delete the store's inventory item after searching for that product.
+* User can delete the store's inventory item after searching for that product.
 * Owner can delete their store when they no longer need it.
-* Owner/Manager can view all the sales that occurred recently.
-* Owner/Manager can view the detailed information of a sale by selecting a sale from the list of sales.
-* Owner/Manager can view the sales and their details based on a date range.
-* Owner/Manager can give the value for minimum quantity of any product that must be present in a store while adding product to store.
+* User can view all the sales that occurred recently.
+* User can view the detailed information of a sale by selecting a sale from the list of sales.
+* User can view the sales and their details based on a date range.
+* User can give the value for minimum quantity of any product that must be present in a store while adding product to store.
 * Based on the default product's quantity value present and the product's quantity available at that time, one can place order for more products by just clicking some buttons.
 
 **Important Notes on Flow of the Application:**
-* Add Product and Add vendor in the main dashboard
+* Add Product and Add vendor in the main dashboard - 
 These are for users to add products or vendors to the global database, so that they can be used by any user to them to their stores.
 
-* Add Vendor and product to a store
-This feature lets users to add vendors to their stores. These will be the ones that would serve products to the store.
+* Add Vendor and Product to a store -
+This feature lets users to add vendors to their stores. These vendors will be the ones that would serve products to the store.
 
-Once a vendor is added to the store, user can now specify which product this vendors sells to them. This will now be added to their inventory. Here they can mention the quantity if they already have some in their store or start at 0.
+Once a vendor is added to the store, user can now specify which products this vendors sells to them. This will now be added to their inventory. Here they can mention the quantity if they already have some in their store or start at 0.
 
 At this point the user can now place an order to any vendor from the list of the vendors that they have added to their store. This is so they can continue their business going forward and keep adding stock to their inventory by placing more and more orders.
 
 * Sales feature
-Ideally this app is to sync the sales data from the local register of a store time to time. This will happen in the future.
+Ideally this app will sync with the sales data from the local register of a store time to time. This will happen in the future.
 
 To simulate this, we have added few sales data to one store - "Skyline View Shopette" of user with user email - "test123@gmail.com". Please refer to this to have an idea of how this feature would integrate with the app.
 
@@ -80,3 +80,10 @@ All the model classes of the project has been tested using Nunit testing for cre
 
 **Exe File Link for iteration - 3:**
 https://drive.google.com/file/d/1z9XOKTlrcT_vYZAflwusemdmzR11oUsF/view?usp=sharing
+
+**Future Scope of this Application:**
+
+* Will work on integrating this desktop application for Android and IOS devices.
+* Will work on integrating the application with the current register software available in local stores.
+* Will work on updating the sales for physical register to the application for every given time period.
+* Will work on integrating the barcode scanner with the application.
