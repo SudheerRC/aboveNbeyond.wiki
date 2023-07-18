@@ -58,4 +58,6 @@ The list views seem to be rendering in all the windows platforms as desired but 
 * Based on the default product's quantity value present and the product's quantity available at that time, one can place order for more products by just clicking some buttons.
 
 **Testing for iteration - 3:**
-Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously manually. All the forms were tested for their ability to interact, and expected functionality of the buttons present in them. Rendering of data to and from the database to forms and list views/ data grid views has also been tested manually. The flow of the application has also been tested manually and its working as expected.
+Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously. All the forms were tested for their ability to interact, and expected functionality of the buttons present in them. Rendering of data to and from the database to forms and list views/ data grid views has also been tested manually. The flow of the application has also been tested manually and its working as expected.
+
+All the model classes of the project has been tested using Nunit testing for creating objects, setting and getting the values of variables appropriately.
