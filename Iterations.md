@@ -57,6 +57,22 @@ The list views seem to be rendering in all the windows platforms as desired but 
 * Owner/Manager can give the value for minimum quantity of any product that must be present in a store while adding product to store.
 * Based on the default product's quantity value present and the product's quantity available at that time, one can place order for more products by just clicking some buttons.
 
+**Important Notes on Flow of the Application**
+* Add Product and Add vendor in the main dashboard
+These are for users to add products or vendors to the global database, so that they can be used by any user to them to their stores.
+
+* Add Vendor and product to a store
+This feature lets users to add vendors to their stores. These will be the ones that would serve products to the store.
+
+Once a vendor is added to the store, user can now specify which product this vendors sells to them. This will now be added to their inventory. Here they can mention the quantity if they already have some in their store or start at 0.
+
+At this point the user can now place an order to any vendor from the list of the vendors that they have added to their store. This is so they can continue their business going forward and keep adding stock to their inventory by placing more and more orders.
+
+* Sales feature
+Ideally this app is to sync the sales data from the local register of a store time to time. This will happen in the future.
+
+To simulate this, we have added few sales data to one store - "Skyline View Shopette" of user with user email - "test123@gmail.com". Please refer to this to have an idea of how this feature would integrate with the app.
+
 **Testing for iteration - 3:**
 Since this is completely based on UI, we have tested manually all the above mentioned working features rigorously. All the forms were tested for their ability to interact, and expected functionality of the buttons present in them. Rendering of data to and from the database to forms and list views/ data grid views has also been tested manually. The flow of the application has also been tested manually and its working as expected.
 
