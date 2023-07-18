@@ -57,7 +57,7 @@ The list views seem to be rendering in all the windows platforms as desired but 
 * User can give the value for minimum quantity of any product that must be present in a store while adding product to store.
 * Based on the default product's quantity value present and the product's quantity available at that time, one can place order for more products by just clicking some buttons.
 
-**Important Notes on Flow of the Application:**
+### **Important Notes on Flow of the Application:**
 * Add Product and Add vendor in the main dashboard - 
 These are for users to add products or vendors to the global database, so that they can be used by any user to them to their stores.
 
